@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" font-family="Arial,sans-serif" fill="white">
+<defs><pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="15" cy="15" r="1.4" fill="#739bb4" opacity=".3"/></pattern></defs>
+<path fill="#0e2437" d="M0 0h960v700H0z"/><path fill="url(#dots)" d="M0 0h960v700H0z"/>
+<text x="66" y="98" font-size="23" letter-spacing="4" fill="#68e2cd">G&amp;J CNC SERVICES</text>
+<text x="60" y="236" font-size="117" font-weight="bold" letter-spacing="-6">SmartVend</text>
+<text x="66" y="302" font-size="38" fill="#bdd2de">Administration portal</text>
+<g fill="#18394f" stroke="#68e2cd" stroke-width="2"><path d="M80 476h800" stroke-dasharray="8 6"/><rect x="66" y="410" width="228" height="132" rx="14"/><rect x="366" y="410" width="228" height="132" rx="14"/><rect x="666" y="410" width="228" height="132" rx="14"/></g>
+<g text-anchor="middle" font-size="29" font-weight="bold"><text x="180" y="486">React</text><text x="480" y="486">REST API</text><text x="780" y="486">SQL Server</text></g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" font-family="Arial,sans-serif" fill="#22223b">
+<rect width="960" height="700" fill="#fffaf3"/>
+<text x="58" y="84" font-size="47" font-weight="bold">Test readability scores</text>
+<text x="58" y="134" font-size="26">Eight generated tests · Scores out of 10</text>
+<circle cx="75" cy="196" r="10" fill="#24234b"/><text x="95" y="205" font-size="25">Human mean</text>
+<rect x="142" y="334.96000000000004" width="20" height="275.03999999999996" rx="4" fill="#24234b"/>
+<text x="175" y="653" font-size="25" text-anchor="middle">#1</text>
+<rect x="242" y="367.71999999999997" width="20" height="242.28000000000003" rx="4" fill="#24234b"/>
+<text x="275" y="653" font-size="25" text-anchor="middle">#2</text>
+<rect x="342" y="367.71999999999997" width="20" height="242.28000000000003" rx="4" fill="#24234b"/>
+<text x="375" y="653" font-size="25" text-anchor="middle">#3</text>
+<rect x="442" y="400.48" width="20" height="209.52" rx="4" fill="#24234b"/>
+<text x="475" y="653" font-size="25" text-anchor="middle">#4</text>
+<rect x="542" y="334.96000000000004" width="20" height="275.03999999999996" rx="4" fill="#24234b"/>
+<text x="575" y="653" font-size="25" text-anchor="middle">#5</text>
+<rect x="642" y="381.03999999999996" width="20" height="228.96" rx="4" fill="#24234b"/>
+<text x="675" y="653" font-size="25" text-anchor="middle">#6</text>
+<rect x="742" y="394.0" width="20" height="216.0" rx="4" fill="#24234b"/>
+<text x="775" y="653" font-size="25" text-anchor="middle">#7</text>
+<rect x="842" y="381.03999999999996" width="20" height="228.96" rx="4" fill="#24234b"/>
+<text x="875" y="653" font-size="25" text-anchor="middle">#8</text>
+<circle cx="350" cy="196" r="10" fill="#3969ed"/><text x="370" y="205" font-size="25">Metrics</text>
+<rect x="165" y="322.0" width="20" height="288.0" rx="4" fill="#3969ed"/>
+<rect x="265" y="322.0" width="20" height="288.0" rx="4" fill="#3969ed"/>
+<rect x="365" y="322.0" width="20" height="288.0" rx="4" fill="#3969ed"/>
+<rect x="465" y="430.0" width="20" height="180.0" rx="4" fill="#3969ed"/>
+<rect x="565" y="322.0" width="20" height="288.0" rx="4" fill="#3969ed"/>
+<rect x="665" y="430.0" width="20" height="180.0" rx="4" fill="#3969ed"/>
+<rect x="765" y="394.0" width="20" height="216.0" rx="4" fill="#3969ed"/>
+<rect x="865" y="322.0" width="20" height="288.0" rx="4" fill="#3969ed"/>
+<circle cx="625" cy="196" r="10" fill="#d45726"/><text x="645" y="205" font-size="25">Language model</text>
+<rect x="188" y="394.0" width="20" height="216.0" rx="4" fill="#d45726"/>
+<rect x="288" y="430.0" width="20" height="180.0" rx="4" fill="#d45726"/>
+<rect x="388" y="430.0" width="20" height="180.0" rx="4" fill="#d45726"/>
+<rect x="488" y="394.0" width="20" height="216.0" rx="4" fill="#d45726"/>
+<rect x="588" y="430.0" width="20" height="180.0" rx="4" fill="#d45726"/>
+<rect x="688" y="394.0" width="20" height="216.0" rx="4" fill="#d45726"/>
+<rect x="788" y="430.0" width="20" height="180.0" rx="4" fill="#d45726"/>
+<rect x="888" y="430.0" width="20" height="180.0" rx="4" fill="#d45726"/>
+<text x="88" y="618" text-anchor="end" font-size="25">0</text><path stroke="#888" opacity=".28" d="M106 610h800"/>
+<text x="88" y="438" text-anchor="end" font-size="25">5</text><path stroke="#888" opacity=".28" d="M106 430h800"/>
+<text x="88" y="258" text-anchor="end" font-size="25">10</text><path stroke="#888" opacity=".28" d="M106 250h800"/>
+</svg>

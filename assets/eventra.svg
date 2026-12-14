@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" font-family="Arial,sans-serif" fill="#242436">
+<defs><linearGradient id="violet" x2="1" y2="1"><stop stop-color="#9026e7"/><stop offset="1" stop-color="#bf85fb"/></linearGradient></defs>
+<path fill="#fafafa" d="M0 0h960v700H0z"/>
+<text x="32" y="44" fill="#9026e7" font-weight="bold" font-size="24">Eventra</text>
+<text x="620" y="43" font-size="18" xml:space="preserve"><tspan fill="#9026e7">Home</tspan>      Events      About      Contact</text>
+<path fill="url(#violet)" d="M0 66h960v406H0z"/>
+<g text-anchor="middle" fill="white">
+<text x="480" y="196" font-weight="bold" font-size="50">Discover What Happens Next</text>
+<text x="480" y="240" font-size="21">Find concerts, festivals, workshops and more — all in one place.</text>
+<rect x="135" y="278" width="400" height="56" rx="10"/><rect x="550" y="278" width="135" height="56" rx="10"/><rect x="700" y="278" width="125" height="56" rx="10"/>
+<text x="763" y="313" fill="#9026e7" font-size="20" font-weight="bold">Search</text>
+<text x="480" y="378" font-size="18" text-decoration="underline">Browse all events</text>
+<text x="480" y="567" font-size="34" font-weight="bold" fill="#242436">Why Eventra?</text>
+<path d="M50 610h265v90H50zM348 610h265v90H348zM646 610h265v90H646z"/>
+<text y="670" font-weight="bold" font-size="21" fill="#242436"><tspan x="182">Smart Search</tspan><tspan x="480">Advanced Filters</tspan><tspan x="778">Location Aware</tspan></text>
+</g><text y="313" font-size="18" fill="#777384"><tspan x="157">Search events, artists...</tspan><tspan x="570">City...</tspan></text>
+</svg>

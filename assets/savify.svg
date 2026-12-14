@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" font-family="Arial,sans-serif" fill="#163f35">
+<path fill="#f5fcf4" d="M0 0h960v700H0z"/>
+<text x="58" y="100" font-weight="bold" font-size="62" letter-spacing="-3">Savify</text>
+<text x="899" y="90" text-anchor="end" font-size="22" letter-spacing="3">SAVINGS GOALS</text>
+<rect x="55" y="160" width="850" height="315" rx="26" fill="#13483e"/>
+<g fill="white">
+<text x="100" y="232" font-size="32">Travel fund</text>
+<text x="96" y="339" font-weight="bold" font-size="76">£1,500</text>
+<text x="370" y="338" font-size="32">of £2,000</text>
+<text x="854" y="338" text-anchor="end" font-weight="bold" font-size="40">75%</text>
+</g>
+<path stroke="#4c7066" stroke-width="25" stroke-linecap="round" d="M110 400h740"/><path stroke="#cefa86" stroke-width="25" stroke-linecap="round" d="M110 400h555"/>
+<text x="60" y="555" font-size="33" font-weight="bold">Transactions</text><text x="60" y="625" font-size="28">Deposit</text><text x="900" y="625" font-size="28" text-anchor="end">+ £150</text>
+</svg>
